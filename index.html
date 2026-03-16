@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Contador de passo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container mt-5">
+        <h1>Contador de passo</h1>
+        <p>Digite os :</p>
+
+        <div class="mb-3">
+            <span>Inicio:</span>
+            <input type="number" id="n1">
+        </div>
+
+        <div class="mb-3">
+            <span>Fim:</span>
+            <input type="number" id="n2">
+        </div>
+
+        <button onclick="clicar()" class="btn btn-primary">Contar</button>
+
+        <hr>
+
+        <div id="resultado">
+            Resultado
+        </div>
+    </div>
+
+    <script>
+        function clicar() {
+            var n1 = document.getElementById('n1').value
+            var n2 = document.getElementById('n2').value
+            var r = document.getElementById('resultado')
+
+            var inicio = Number(n1)
+            var fim = Number(n2)
+
+            r.innerHTML = ""
+
+        
+            for (var i = inicio; i <= fim; i++) {
+                r.innerHTML += "|" + i + "| "
+            }
+        }
+    </script>
+
+</body>
+</html>
